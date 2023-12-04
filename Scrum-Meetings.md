@@ -14,8 +14,7 @@ Date: 11/28/2023
  - Discuss github issues  
 
 ## Meeting 10
-Date: 11/21/2023
-<br>
+See sprint retrospective 
 
 ## Meeting 9
 Date: 11/7/2023

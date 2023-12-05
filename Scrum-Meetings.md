@@ -1,3 +1,10 @@
+## Meeting 13 
+Date: 12/04/2023
+<br>Topic: Discuss Sprint 3 and Assignment 6
+- We discussed the remaining tasks for sprint 3, and what we can get done before tomorrows presentation.
+- We conducted a code review over zoom, and helped a team member resolve conflicts in her code.
+- We discussed how we will complete assignment 6 by tomorrow. 
+
 ## Meeting 12 
 Date: 11/30/2023
 <br>Topic: Discuss Sprint 3 
